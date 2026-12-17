@@ -1,6 +1,7 @@
-# 第五组参数 + 全硬约束论文实验原始数据
 
-本目录按论文实验类型整理，不移动或修改原始实验目录。除参数敏感性分析外，本文主方法数据均使用第五组权重与全硬约束：
+# 第三组参数 + 约束论文实验原始数据
+
+本目录按论文实验类型整理，不移动或修改原始实验目录。除参数敏感性分析外，本文主方法数据均使用第三组权重与约束：
 
 - `w_net = 0.35`
 - `w_track = 0.65`
@@ -9,9 +10,9 @@
 
 根目录共 6 个条目：5 个实验目录和本说明文件。
 
-1. `01_weight_sensitivity`：参数组 1、3、5、7、9。第 3 组为原 R4 全硬约束基准数据。
-2. `02_random_seed_validation`：seed 0、1、2、3、6、7、8、16、11、12；每个种子包含本文方法、IDM、PECC、CLAC、ADCS。
-3. `03_ablation`：按要求暂时为空。
+1. `01_weight_sensitivity`：参数组 1、2、3、4、5。
+2. `02_random_seed_validation`：seed 0、1、2、3、4、5、6、7、8、9；每个种子包含本文方法、IDM、PECC、CLAC、ADCS。
+3. `03_ablation`
 4. `04_string_stability`：`+1.0 m/s` 与 `-1.0 m/s`、2 s ramp、60--70 s 脉冲、160 s 实验。
 5. `05_fleet_scale`：5、7、9 辆跟驰车。
 
@@ -25,8 +26,9 @@
 
 ## 地图来源
 
-- 参数敏感性、随机种子和稳定性：`18507692/2017-04-04_Testfeld_A9_Nord_irregular_strong_0_10km.xodr`
-- 规模实验 5 辆车：上述 irregular strong 地图。
-- 规模实验 7、9 辆车：`18507692/2017-04-04_Testfeld_A9_Nord_irregular_strong_flat_prefix150m_0_10km.xodr`，用于统一车队起点。
+- 参数敏感性、随机种子和稳定性：`18507692/2017-04-04_Testfeld_A9_Nord_0_10km.xodr`
+- 规模实验辆车：上述地图。
 
-随机实验中的 IDM、PECC、CLAC 和 ADCS 使用各自控制方法，不涉及第五组 DMPC 权重；它们与本文方法共享相同种子的随机参数和道路工况。
+随机实验中的 IDM、PECC、CLAC 和 ADCS 使用各自控制方法，它们与本文方法共享相同种子的随机参数和道路工况。
+# NET-DMPC
+
