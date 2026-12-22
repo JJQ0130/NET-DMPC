@@ -1,0 +1,37 @@
+﻿case_index,time_s,route_s_m,vehicle_id,method,solve_time_s,success,status,iterations,max_constraint_violation
+0,1,141.613726,follower_1,rolling_freeze_convex_qp,1.3859406,True,optimal,,
+0,1,141.613726,follower_1,original_nonlinear_slsqp,0.5625741,True,Optimization terminated successfully,19,3.4730898712531655e-14
+1,27,660.826839,follower_2,rolling_freeze_convex_qp,0.4613029999999995,True,optimal,,
+1,27,660.826839,follower_2,original_nonlinear_slsqp,1.2543132000000004,True,Optimization terminated successfully,20,2.719420608837675e-12
+2,53,1189.05368,follower_3,rolling_freeze_convex_qp,0.43995470000000005,True,optimal,,
+2,53,1189.05368,follower_3,original_nonlinear_slsqp,1.3434294000000007,True,Optimization terminated successfully,60,4.4398165699455205e-13
+3,79.5,1751.20801,follower_4,rolling_freeze_convex_qp,0.37825740000000046,True,optimal,,
+3,79.5,1751.20801,follower_4,original_nonlinear_slsqp,0.8486546000000006,True,Optimization terminated successfully,41,1.3260544398652208e-10
+4,105.5,2261.29264,follower_5,rolling_freeze_convex_qp,0.3613092999999985,True,optimal,,
+4,105.5,2261.29264,follower_5,original_nonlinear_slsqp,0.43931199999999926,True,Optimization terminated successfully,20,1.547770852455832e-11
+5,132,2973.54194,follower_1,rolling_freeze_convex_qp,0.35553560000000026,True,optimal,,
+5,132,2973.54194,follower_1,original_nonlinear_slsqp,1.1499585999999997,True,Optimization terminated successfully,55,6.564382284274251e-13
+6,158,3522.38856,follower_2,rolling_freeze_convex_qp,0.34617849999999883,True,optimal,,
+6,158,3522.38856,follower_2,original_nonlinear_slsqp,0.3888908999999998,True,Optimization terminated successfully,18,6.299778407270473e-13
+7,184.5,4060.86523,follower_3,rolling_freeze_convex_qp,0.3625893999999998,True,optimal,,
+7,184.5,4060.86523,follower_3,original_nonlinear_slsqp,0.7527370999999992,True,Optimization terminated successfully,34,2.0749231326167017e-12
+8,210.5,4584.70194,follower_4,rolling_freeze_convex_qp,0.32055770000000017,True,optimal,,
+8,210.5,4584.70194,follower_4,original_nonlinear_slsqp,0.5390198999999996,True,Optimization terminated successfully,26,6.499228238920907e-13
+9,237,5141.03518,follower_5,rolling_freeze_convex_qp,0.3561348999999998,True,optimal,,
+9,237,5141.03518,follower_5,original_nonlinear_slsqp,0.5325439000000003,True,Optimization terminated successfully,25,6.187179674849164e-13
+10,263,5797.4158,follower_1,rolling_freeze_convex_qp,0.35673079999999885,True,optimal,,
+10,263,5797.4158,follower_1,original_nonlinear_slsqp,0.8826965999999992,True,Optimization terminated successfully,45,3.1957427155948626e-12
+11,289.5,6337.27793,follower_2,rolling_freeze_convex_qp,0.37764859999999985,True,optimal,,
+11,289.5,6337.27793,follower_2,original_nonlinear_slsqp,1.1233381999999992,True,Optimization terminated successfully,55,7.288137107708259e-13
+12,315.5,6881.92431,follower_3,rolling_freeze_convex_qp,0.3107982000000007,True,optimal,,
+12,315.5,6881.92431,follower_3,original_nonlinear_slsqp,1.1083742,True,Optimization terminated successfully,54,2.0587195143084713e-12
+13,342,7438.25426,follower_4,rolling_freeze_convex_qp,0.40031049999999993,True,optimal,,
+13,342,7438.25426,follower_4,original_nonlinear_slsqp,0.8525168000000001,True,Optimization terminated successfully,42,2.119533511917883e-12
+14,368,7986.55513,follower_5,rolling_freeze_convex_qp,0.3783168000000006,True,optimal,,
+14,368,7986.55513,follower_5,original_nonlinear_slsqp,0.8965767999999983,True,Optimization terminated successfully,44,1.3019750208509429e-12
+15,394.5,8707.40336,follower_1,rolling_freeze_convex_qp,0.3677514000000019,True,optimal,,
+15,394.5,8707.40336,follower_1,original_nonlinear_slsqp,0.8138055000000008,True,Optimization terminated successfully,41,3.726671911601781e-12
+16,420.5,9270.00812,follower_2,rolling_freeze_convex_qp,0.3547035999999994,True,optimal,,
+16,420.5,9270.00812,follower_2,original_nonlinear_slsqp,0.9636589999999998,True,Optimization terminated successfully,48,5.289449542429658e-12
+17,447,9868.7993,follower_3,rolling_freeze_convex_qp,0.3827877999999973,True,optimal,,
+17,447,9868.7993,follower_3,original_nonlinear_slsqp,0.9968657999999984,True,Optimization terminated successfully,48,6.514249643180259e-12

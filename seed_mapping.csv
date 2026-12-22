@@ -1,0 +1,11 @@
+﻿scenario_index,original_folder,source_seed,corrected_folder
+0,seed_0000,0,seed_0000
+1,seed_0001,1,seed_0001
+2,seed_0002,2,seed_0002
+3,seed_0003,3,seed_0003
+4,seed_0004,6,seed_0006
+5,seed_0005,7,seed_0007
+6,seed_0006,8,seed_0008
+7,seed_0007,11,seed_0011
+8,seed_0008,12,seed_0012
+9,seed_0009,16,seed_0016

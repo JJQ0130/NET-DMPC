@@ -1,2 +1,0 @@
-﻿num_followers,total_energy_kJ,net_additional_energy_kJ,min_gap_m,max_speed_error_m_s,max_jerk_m_s3,infeasible_count,nonoptimal_count,summary_path
-5,73982.99563199998,26960.030957512652,15.097241702920655,0.5491404496962708,0.2670838216329462,0,0,D:\vscode\MPC-Carla-main\experiments\r4_hard_fleet_scale_rerun_5_7_20260712\f5\R4_hard_f5_rerun_0_10km_summary.json

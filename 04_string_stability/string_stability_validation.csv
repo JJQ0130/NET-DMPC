@@ -1,3 +1,3 @@
-﻿case,pulse_delta_v_m_s,pulse_start_time_s,pulse_end_time_s,pulse_ramp_time_s,min_gap_m,min_safety_margin_m,max_abs_gap_error_m,max_abs_speed_error_m_s,max_abs_jerk_m_s3,max_adjacent_G_inf,max_adjacent_G_2,infeasible_count,nonoptimal_count
-pulse_plus_1p0mps,1.0,60.0,70.0,2.0,14.283672663725838,6.283672663725838,3.2276308814522174,1.0113219483828608,0.6616822580979244,1.019650524891674,0.9974379624047099,0,0
-pulse_minus_1p0mps,-1.0,60.0,70.0,2.0,14.514987155984727,6.514987155984727,3.2285056018478357,0.596127120520535,0.5201335083326406,1.007175274704007,1.0753683524074331,0,0
+﻿case,pulse_delta_v_m_s,pulse_start_time_s,pulse_end_time_s,pulse_ramp_time_s,min_gap_m,min_safety_margin_m,min_dynamic_safety_margin_m,max_abs_gap_error_m,max_abs_speed_error_m_s,max_abs_jerk_m_s3,max_adjacent_G_inf,max_adjacent_G_2,infeasible_count,nonoptimal_count
+pulse_plus_1p0mps,1.0,60.0,70.0,2.0,14.283672663725838,6.283672663725838,1.10731927,3.2276308814522174,1.0113219483828608,0.6616822580979244,1.019650524891674,0.9974379624047099,0,0
+pulse_minus_1p0mps,-1.0,60.0,70.0,2.0,14.514987155984727,6.514987155984727,1.29170592,3.2285056018478357,0.596127120520535,0.5201335083326406,1.007175274704007,1.0753683524074331,0,0
